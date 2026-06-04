@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión Emocional - Proyecto PEC</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+    <style>
+        :root {
+            --fondo-calido: #FFF0F5;      
+            --color-principal: #FF69B4;   
+            --color-secundario: #C2185B;  
+            --texto-oscuro: #2D142C;      
+            --fondo-seccion: #FFFFFF;     
+            --rosa-claro: #FFE4E1;        
+        }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: var(--fondo-calido); color: var(--texto-oscuro); margin: 0; padding: 0; line-height: 1.6; }
+        header { background-color: var(--color-principal); color: white; padding: 35px 20px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 15px; box-shadow: 0 4px 10px rgba(194, 24, 91, 0.2); }
+        header h1 { margin: 0; font-size: 2.4rem; font-weight: 700; }
+        .icono-proyecto { font-size: 2.8rem; }
+        nav { background-color: var(--color-secundario); display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; padding: 12px 20px; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        nav a { color: white; text-decoration: none; font-weight: 600; padding: 10px 22px; border-radius: 30px; background-color: rgba(255, 255, 255, 0.15); transition: all 0.3s; border: 1px solid rgba(255, 255, 255, 0.1); }
+        nav a:hover, nav a.activo { background-color: white; color: var(--color-secundario); transform: translateY(-2px); }
+        main { padding: 25px 20px; max-width: 950px; margin: auto; min-height: 50vh; }
+        section { background-color: var(--fondo-seccion); margin-bottom: 35px; padding: 35px; border-radius: 16px; box-shadow: 0 8px 16px rgba(194, 24, 91, 0.04); border-left: 6px solid var(--color-principal); }
+        h2 { color: var(--color-secundario); border-bottom: 2px solid var(--fondo-calido); padding-bottom: 8px; margin-top: 0; font-size: 1.6rem; }
+        .contenedor-marquesina { overflow: hidden; background: var(--rosa-claro); padding: 12px; border-radius: 30px; margin-bottom: 30px; white-space: nowrap; }
+        .texto-movimiento { display: inline-block; animation: moverTexto 25s linear infinite; font-weight: 600; color: var(--color-secundario); }
+        @keyframes moverTexto { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+        .imagen-contenido { max-width: 100%; border-radius: 12px; display: block; margin: 25px auto; transition: transform 0.3s; }
+        .imagen-contenido:hover { transform: scale(1.015); }
+        .contenedor-video { background-color: var(--fondo-calido); padding: 24px; border-radius: 12px; text-align: center; border: 2px dashed var(--color-principal); margin-top: 20px; }
+        video { width: 100%; max-width: 750px; border-radius: 8px; margin-top: 15px; background-color: #000; }
+        .destacado { background-color: var(--fondo-calido); padding: 20px; border-radius: 10px; font-style: italic; border-left: 5px solid var(--color-secundario); text-align: center; margin: 20px 0; font-weight: 500; }
+        a.enlace-apoyo { color: var(--color-secundario); font-weight: bold; border-bottom: 1px dashed var(--color-secundario); text-decoration: none; }
+        footer { background-color: var(--texto-oscuro); color: #FAFAFA; text-align: center; padding: 30px 20px; margin-top: 50px; font-size: 0.95rem; border-top: 4px solid var(--color-principal); }
+    </style>
+</head>
+<body>
+    <header>
+        <span class="icono-proyecto">🌸🧠💖</span>
+        <h1>Proyecto Escolar PEC: Psicología de las Emociones</h1>
+    </header>
+    <nav>
+        <a href="index.html" class="">Inicio</a>
+        <a href="concepto.html" class="">Concepto y Tipos</a>
+        <a href="funciones.html" class="">Funciones y Rasgos</a>
+        <a href="gestion.html" class="activo">Gestión Emocional</a>
+        <a href="recursos.html" class="">Bibliografía</a>
+    </nav>
+    <main>
+        <article>
+            
+            <section>
+                <h2>4. ¿Por qué las emociones no son malas?</h2>
+                <div class="destacado">
+                    <p>"No existen emociones negativas o dañinas por naturaleza; el peligro real radica en no saber identificarlas, reprimirlas o gestionarlas."</p>
+                </div>
+                <p>El problema jamás será la emoción, sino la <strong>conducta derivada de una falta de regulación</strong>:</p>
+                <ul>
+                    <li><strong>El Miedo:</strong> No es malo; te protege. Lo dañino es dejar que se transforme en un pánico paralizante.</li>
+                    <li><strong>La Ira:</strong> No es mala; te avisa que se ha cometido una injusticia. Lo destructivo es canalizarla mediante la violencia.</li>
+                </ul>
+    <section>
+    <h2>5. Video de Apoyo: La Rueda de las Emociones</h2>
+    <div class="contenedor-video">
+        <iframe width="100%" height="315" 
+            src="https://www.youtube.com/embed/n3Xv_g3g-mA" title="¿Qué son las emociones?"
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+        
+        </article>
+    </main>
+    <footer>
+        <p><strong>Proyecto Escolar PEC • Edición Especial</strong></p>
+        <p>Área: Diseño Técnico de Páginas Web y Psicología Aplicada</p>
+    </footer>
+</body>
+</html>
